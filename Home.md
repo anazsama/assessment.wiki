@@ -6,4 +6,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果について
-[診断結果の一覧](https://github.com/anazsama/assessment/wiki/Results)
+[こちら](Results)
